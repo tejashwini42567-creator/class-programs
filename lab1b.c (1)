@@ -1,0 +1,12 @@
+#include<math.h>
+#include<stdio.h>
+int main ()
+{
+float a,b,c,d,distance;
+printf("give all the values");
+scanf("%f%f%f%f",&a,&b,&c,&d);
+distance=(c-a)*(c-a)+(d-b)*(d-b);
+printf("The value of distance is %f",distance);
+return 0;
+}
+                                       
